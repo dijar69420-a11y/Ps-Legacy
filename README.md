@@ -7,7 +7,7 @@ Turn your keyboard and mouse into a DualShock 4 controller for PS Remote Play on
 
 PS Legacy creates a virtual controller on your PC. Remote Play sees it as a regular gamepad, so you can play your PS5 games with keys and a mouse.
 
-Ko-fi
+Ko-fi: https://ko-fi.com/pslegacy/goal?g=0
 
 Features
 On-screen controller that lights up as you press keys
